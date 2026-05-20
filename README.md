@@ -38,7 +38,7 @@ Slack のエクスポートデータをターミナル上で全文検索・閲�
 ## セットアップ
 
 ```bash
-git clone https://github.com/your-username/slack-export-viewer.git
+git clone https://github.com/takahashilabo/slack-export-viewer.git
 cd slack-export-viewer
 
 # 依存パッケージのインストール
